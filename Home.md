@@ -1,4 +1,6 @@
-# Welcome to the Cat-Photo-App wiki!
+# Cat Photo App
+
+## Welcome to the Cat-Photo-App wiki!
 
 ### Creator: [Anitta Siby](https://github.com/tinkerness)
 ### Mentor : FreeCodeCamp
